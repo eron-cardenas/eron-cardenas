@@ -15,3 +15,7 @@ Una tienda en línea de bolsas, perfumes, ropa y calzado de marca que ya está f
 ## Con qué trabajo
 
 PHP, JavaScript, HTML y CSS sin frameworks, y publico las páginas en Hostinger. En la tienda también conecté Mercado Pago, el inicio de sesión con Google y Gemini para el chat.
+
+## Contacto
+
+Me puedes escribir por [LinkedIn](https://www.linkedin.com/in/eron-c%C3%A1rdenas-ortu%C3%B1o-5a0b8a456/).

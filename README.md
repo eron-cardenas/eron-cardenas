@@ -18,4 +18,4 @@ PHP, JavaScript, HTML y CSS sin frameworks, y publico las páginas en Hostinger.
 
 ## Contacto
 
-Me puedes escribir por [LinkedIn](https://www.linkedin.com/in/eron-c%C3%A1rdenas-ortu%C3%B1o-5a0b8a456/).
+Me puedes escribir por [LinkedIn](https://www.linkedin.com/in/eron-cardenas/).

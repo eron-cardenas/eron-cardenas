@@ -1,21 +1,27 @@
-# Hola, soy Eron Cardenas
+# Hi, I'm Eron Cárdenas Ortuño
 
-Estudio Ingeniería en Sistemas y hago páginas web para negocios, desde una página sencilla para que te encuentren en internet hasta una tienda en línea completa.
+Computer Systems Engineering student at Instituto Tecnológico de Morelia, Mexico. I build websites for businesses, from a simple page that helps people find you online to a complete online store.
 
-## Lo que he hecho
+**Portfolio:** [eron-cardenas.github.io](https://eron-cardenas.github.io) · **LinkedIn:** [linkedin.com/in/eron-cardenas](https://www.linkedin.com/in/eron-cardenas/)
+
+## What I've built
 
 ### MJ Shopping Time
 
-[mjshoppingtime.com](https://mjshoppingtime.com) · [Ver el código](https://github.com/eron-cardenas/mj-shopping-time)
+[mjshoppingtime.com](https://mjshoppingtime.com) · [View the code](https://github.com/eron-cardenas/mj-shopping-time)
 
-[![Tienda MJ Shopping Time](https://raw.githubusercontent.com/eron-cardenas/mj-shopping-time/main/capturas/inicio-compu.jpg)](https://github.com/eron-cardenas/mj-shopping-time)
+[![MJ Shopping Time store](https://raw.githubusercontent.com/eron-cardenas/mj-shopping-time/main/capturas/inicio-compu.jpg)](https://github.com/eron-cardenas/mj-shopping-time)
 
-Una tienda en línea de bolsas, perfumes, ropa y calzado de marca que ya está funcionando, tiene carrito, pedidos por transferencia o con tarjeta con Mercado Pago, cuentas para las clientas, un chat con IA que ayuda a encontrar productos y un panel para que la dueña maneje todo desde su celular.
+A live online store for brand-name bags, perfumes, clothing and shoes. It has a cart, orders paid by bank transfer or by card with Mercado Pago, customer accounts, an AI chat that helps shoppers find products, and an admin panel the owner uses to run everything from her phone.
 
-## Con qué trabajo
+## What I work with
 
-PHP, JavaScript, HTML y CSS sin frameworks, y publico las páginas en Hostinger. En la tienda también conecté Mercado Pago, el inicio de sesión con Google y Gemini para el chat.
+PHP, JavaScript, HTML and CSS without frameworks, and I publish my sites on Hostinger. For the store I also integrated Mercado Pago, Sign in with Google and Google Gemini for the chat.
 
-## Contacto
+## Contact
 
-Me puedes escribir por [LinkedIn](https://www.linkedin.com/in/eron-cardenas/).
+Email me at eronortuno@gmail.com or message me on [LinkedIn](https://www.linkedin.com/in/eron-cardenas/).
+
+---
+
+¿Tienes un negocio en Morelia y necesitas una página web? Escríbeme a eronortuno@gmail.com.
